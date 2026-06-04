@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# auto generated files
+auto_claim_results/
+auto_submit_results/
+
+# User-specific files
+.user.json
